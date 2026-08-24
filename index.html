@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>RENÖVA+ | Colágeno Premium</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         BARRA SUPERIOR
+    ========================== -->
+
+    <div class="top-bar">
+
+        <span>
+            🚚 Envíos a todo el Perú 🇵🇪
+        </span>
+
+        <span>
+            ✨ Bienestar y cuidado diario
+        </span>
+
+        <span>
+            💬 Escríbenos por WhatsApp
+        </span>
+
+    </div>
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <header>
+
+        <div class="logo">
+            RENÖVA<span>+</span>
+        </div>
+
+        <nav id="menu">
+
+            <a href="#inicio">INICIO</a>
+            <a href="#productos">PRODUCTOS</a>
+            <a href="#beneficios">BENEFICIOS</a>
+            <a href="#nosotros">NOSOTROS</a>
+            <a href="#contacto">CONTACTO</a>
+
+        </nav>
+
+        <div class="nav-right">
+
+            <button class="cart-button"
+                    onclick="mostrarCarrito()">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span id="contador">0</span>
+
+            </button>
+
+            <button class="menu-button"
+                    onclick="abrirMenu()">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="hero" id="inicio">
+
+        <div class="hero-text">
+
+            <p class="mini-title">
+                BIENESTAR Y CUIDADO DIARIO ✨
+            </p>
+
+            <h1>
+                COLÁGENO RENÖVA+
+                <br>
+                <span>PARA TU MEJOR VERSIÓN</span>
+            </h1>
+
+            <p class="description">
+                Fórmula premium en polvo para preparar
+                una bebida instantánea a base de arándano,
+                colágeno hidrolizado, fibra de avena y sabor berries.
+            </p>
+
+            <div class="benefits-small">
+
+                <div>
+                    <i class="fa-solid fa-droplet"></i>
+                    <p>Piel más firme</p>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-bone"></i>
+                    <p>Articulaciones</p>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-person"></i>
+                    <p>Bienestar diario</p>
+                </div>
+
+            </div>
+
+            <a href="#productos"
+               class="btn-main">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                COMPRAR AHORA
+
+            </a>
+
+            <p class="shipping">
+                🚚 Envíos a todo el Perú 🇵🇪
+            </p>
+
+        </div>
+
+
+        <!-- IMÁGENES -->
+
+        <div class="hero-image">
+
+            <img src="img/renova-polvo.webp.jpg"
+                 alt="RENÖVA+ Colágeno en polvo">
+
+            <img class="hero-bote"
+                 src="img/renova-bote.webp.jpg"
+                 alt="RENÖVA+ Colágeno">
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CARACTERÍSTICAS
+    ========================== -->
+
+    <section class="features">
+
+        <div class="feature">
+
+            <i class="fa-solid fa-certificate"></i>
+
+            <div>
+
+                <h3>PRODUCTO ORIGINAL</h3>
+
+                <p>Producto de calidad</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="feature">
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            <div>
+
+                <h3>ENVÍOS GRATIS</h3>
+
+                <p>A todo el Perú</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="feature">
+
+            <i class="fa-solid fa-lock"></i>
+
+            <div>
+
+                <h3>COMPRA SEGURA</h3>
+
+                <p>Compra con confianza</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="feature">
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            <div>
+
+                <h3>ATENCIÓN PERSONALIZADA</h3>
+
+                <p>WhatsApp 981340253</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PRODUCTOS
+    ========================== -->
+
+    <section class="products-section"
+             id="productos">
+
+        <div class="section-title">
+
+            <p>CONOCE NUESTROS PRODUCTOS</p>
+
+            <h2>
+                Nuestros <span>Productos</span>
+            </h2>
+
+        </div>
+
+
+        <div class="products">
+
+
+            <!-- PRODUCTO 1 -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+
+                    <span class="tag">
+                        MÁS VENDIDO
+                    </span>
+
+                    <img src="img/renova-polvo.webp.jpg"
+                         alt="RENÖVA+ Polvo">
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <h3>
+                        RENÖVA+ STICKS
+                    </h3>
+
+                    <p>
+                        Mezcla en polvo para preparar
+                        bebida instantánea.
+                    </p>
+
+
+                    <div class="product-data">
+
+                        <span>
+                            <b>11.4g</b>
+                            Proteína
+                        </span>
+
+                        <span>
+                            <b>0g</b>
+                            Grasas
+                        </span>
+
+                        <span>
+                            <b>0g</b>
+                            Azúcar
+                        </span>
+
+                    </div>
+
+
+                    <div class="price">
+                        S/ 170.00
+                    </div>
+
+
+                    <button class="add-cart"
+                            onclick="agregarCarrito('RENÖVA+ STICKS', 170)">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        AGREGAR AL CARRITO
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- PRODUCTO 2 -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+
+                    <span class="tag">
+                        ORIGINAL
+                    </span>
+
+                    <img src="img/renova-bote.webp.jpg"
+                         alt="RENÖVA+ Bote">
+
+                </div>
+
+
+                <div class="product-info">
+
+                    <h3>
+                        RENÖVA+ FRASCO
+                    </h3>
+
+                    <p>
+                        Colágeno hidrolizado en polvo
+                        con sabor berries.
+                    </p>
+
+
+                    <div class="product-data">
+
+                        <span>
+                            <b>11.4g</b>
+                            Proteína
+                        </span>
+
+                        <span>
+                            <b>0g</b>
+                            Grasas
+                        </span>
+
+                        <span>
+                            <b>0g</b>
+                            Azúcar
+                        </span>
+
+                    </div>
+
+
+                    <div class="price">
+                        S/ 170.00
+                    </div>
+
+
+                    <button class="add-cart"
+                            onclick="agregarCarrito('RENÖVA+ FRASCO', 170)">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                        AGREGAR AL CARRITO
+
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         BENEFICIOS
+    ========================== -->
+
+    <section class="benefits-section"
+             id="beneficios">
+
+        <div class="section-title">
+
+            <p>CALIDAD Y BIENESTAR</p>
+
+            <h2>
+                ¿Por qué elegir <span>RENÖVA+</span>?
+            </h2>
+
+        </div>
+
+
+        <div class="benefits-grid">
+
+            <div class="benefit-box">
+
+                <i class="fa-solid fa-star"></i>
+
+                <h3>Calidad Premium</h3>
+
+                <p>
+                    Producto pensado para acompañar
+                    tu bienestar diario.
+                </p>
+
+            </div>
+
+
+            <div class="benefit-box">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <h3>Cuida tu bienestar</h3>
+
+                <p>
+                    Incorpora colágeno a tu rutina
+                    de una manera sencilla.
+                </p>
+
+            </div>
+
+
+            <div class="benefit-box">
+
+                <i class="fa-solid fa-leaf"></i>
+
+                <h3>Fácil de preparar</h3>
+
+                <p>
+                    Disfruta de RENÖVA+ de manera
+                    práctica todos los días.
+                </p>
+
+            </div>
+
+
+            <div class="benefit-box">
+
+                <i class="fa-solid fa-shield-heart"></i>
+
+                <h3>Compra segura</h3>
+
+                <p>
+                    Atención personalizada antes
+                    y después de tu compra.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         NOSOTROS
+    ========================== -->
+
+    <section class="about"
+             id="nosotros">
+
+        <div class="about-image">
+
+            <img src="img/renova-bote.webp.jpg"
+                 alt="RENÖVA+">
+
+        </div>
+
+
+        <div class="about-text">
+
+            <p class="mini-title">
+                SOBRE RENÖVA+
+            </p>
+
+            <h2>
+                Bienestar que forma parte
+                de tu día.
+            </h2>
+
+            <p>
+                En RENÖVA+ buscamos ofrecer productos
+                que puedan formar parte de una rutina
+                de bienestar práctica y sencilla.
+            </p>
+
+            <p>
+                Nuestro colágeno está pensado para
+                quienes buscan complementar su día
+                con una bebida fácil de preparar.
+            </p>
+
+            <a class="btn-main"
+               href="https://wa.me/51981340253?text=Hola%20RENÖVA%2B%2C%20quiero%20información%20sobre%20sus%20productos."
+               target="_blank">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                HABLAR POR WHATSAPP
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         TESTIMONIOS
+    ========================== -->
+
+    <section class="testimonials">
+
+        <div class="section-title">
+
+            <p>EXPERIENCIAS</p>
+
+            <h2>
+                Lo que dicen nuestros
+                <span>clientes</span>
+            </h2>
+
+        </div>
+
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "Me gusta mucho porque es práctico
+                    para incluirlo en mi rutina diaria."
+                </p>
+
+                <h4>
+                    Cliente RENÖVA+
+                </h4>
+
+            </div>
+
+
+            <div class="testimonial">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "El sabor berries me parece agradable
+                    y es muy fácil de preparar."
+                </p>
+
+                <h4>
+                    Cliente RENÖVA+
+                </h4>
+
+            </div>
+
+
+            <div class="testimonial">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "La atención por WhatsApp fue rápida
+                    y pude coordinar mi pedido."
+                </p>
+
+                <h4>
+                    Cliente RENÖVA+
+                </h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         WHATSAPP
+    ========================== -->
+
+    <section class="whatsapp-section">
+
+        <div>
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            <div>
+
+                <h2>
+                    ¿Tienes alguna pregunta?
+                </h2>
+
+                <p>
+                    Escríbenos directamente por WhatsApp.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <a href="https://wa.me/51981340253?text=Hola%20RENÖVA%2B%2C%20quiero%20comprar%20un%20producto."
+           target="_blank">
+
+            ESCRIBIR AHORA
+
+        </a>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer id="contacto">
+
+        <div class="footer-column">
+
+            <div class="logo">
+                RENÖVA<span>+</span>
+            </div>
+
+            <p>
+                Bienestar y cuidado diario ✨
+            </p>
+
+            <p>
+                Envíos a todo el Perú 🇵🇪
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                ENLACES
+            </h3>
+
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#beneficios">Beneficios</a>
+            <a href="#nosotros">Nosotros</a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                CONTACTO
+            </h3>
+
+            <p>
+                📱 981 340 253
+            </p>
+
+            <p>
+                💬 WhatsApp
+            </p>
+
+            <p>
+                🇵🇪 Lima - Perú
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h3>
+                SÍGUENOS
+            </h3>
+
+            <div class="social">
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+                <a href="https://wa.me/51981340253"
+                   target="_blank">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <div class="copyright">
+
+        © 2026 RENÖVA+ Perú |
+        Todos los derechos reservados.
+
+    </div>
+
+
+    <!-- =========================
+         CARRITO
+    ========================== -->
+
+    <div id="cart-modal"
+         class="cart-modal">
+
+        <div class="cart-content">
+
+            <button class="close-cart"
+                    onclick="cerrarCarrito()">
+
+                ×
+
+            </button>
+
+            <h2>
+                Mi carrito
+            </h2>
+
+            <div id="cart-items"></div>
+
+            <div class="cart-total">
+
+                Total:
+
+                <strong id="cart-total">
+                    S/ 0.00
+                </strong>
+
+            </div>
+
+            <button class="checkout"
+                    onclick="comprarWhatsApp()">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                COMPRAR POR WHATSAPP
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="javascript.js"></script>
+
+</body>
+
+</html>
